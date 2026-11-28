@@ -678,18 +678,9 @@ td:hover .rf-edit-icon,
 }
 
 /* Stable minimum widths — prevents column shifting during edit */
-.controller-issues.action-index table.list td.subject        { min-width: 200px; }
-.controller-issues.action-index table.list td.status         { min-width: 100px; }
-.controller-issues.action-index table.list td.priority       { min-width: 90px;  }
-.controller-issues.action-index table.list td.assigned_to    { min-width: 110px; }
-.controller-issues.action-index table.list td.fixed_version  { min-width: 110px; }
-.controller-issues.action-index table.list td.project        { min-width: 110px; }
-.controller-issues.action-index table.list td.tracker        { min-width: 90px;  }
-.controller-issues.action-index table.list td.category       { min-width: 90px;  }
-.controller-issues.action-index table.list td.done_ratio     { min-width: 130px; }
-.controller-issues.action-index table.list td.estimated_hours{ min-width: 90px;  }
-.controller-issues.action-index table.list td.start_date,
-.controller-issues.action-index table.list td.due_date       { min-width: 120px; }
+/* Keep columns responsive so the Issues table never overflows or clips */
+.controller-issues.action-index .autoscroll { overflow-x: auto; max-width: 100%; }
+.controller-issues.action-index table.list td.rf-editing { min-width: 140px; }
 
 /* Done ratio percentage label */
 .rf-done-pct {
