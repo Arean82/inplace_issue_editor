@@ -13,7 +13,7 @@ Redmine::Plugin.register :inplace_issue_editor do
   description 'Professional inline editing for Redmine issues, projects, and custom fields. ' \
               'Supports issue list, issue detail, project table, and project card views with ' \
               'clean searchable dropdowns, permission-aware controls, and zero layout disruption.'
-  version     '7.0.0'
+  version     '1.0.0'
   url         'https://github.com/Arean82/inplace_issue_editor'
   requires_redmine version_or_higher: '5.0.0'
   settings partial: 'settings/blank_pages'
