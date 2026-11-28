@@ -275,30 +275,4 @@ See the [full release notes](RELEASE_NOTES.md) for planned improvements.
 **Features**
 -  Inplace-issue-editor plugin: Add Redmine Version 7.0 Compatibility with Backward Support for Redmine 5.x and 6.x
 
----
 
-## Support
-
-| Channel | Link |
-|---------|------|
-| Knowledge Base | [.com/knowledge-base](https://www..com/knowledge-base/) |
-| Plugin Docs | [knowledge-base/plugins/inline-editor-plugin](https://www..com/knowledge-base/plugins/inline-editor-plugin/) |
-| Email | support@.com |
-| Website | [.com](https://www..com) |
-
----
-
-<p align="center">
-  <img src="https://www..com/wp-content/uploads/2025/10/-logo.svg" alt="" width="140" />
-</p>
-
-<p align="center">
-  Redmine plugins for modern teams.<br/>
-  Built by <a href="https://www.zehntech.com">Zehntech Technologies Inc.</a>
-</p>
-
-<p align="center">
-  <a href="https://www..com">Website</a> ·
-  <a href="https://www..com/product/packs/all-plugins/">All Plugins</a> ·
-  <a href="https://www..com/about/">About Us</a>
-</p>
