@@ -52,7 +52,7 @@ Redmine's default edit flow requires opening a full form for every field change.
 - In-place editing respects all existing Redmine role and field-level permissions — no bypasses
 - Custom fields configured in Redmine are available for inplace editing
 - Compatible with Redmine's existing permission system — no additional permission configuration required
-- Swagger API documentation available at `/inplace_issue_editor/api_doc`
+
 
 ### Reporting & Audit
 - Every inplace edit recorded identically to standard form edits in the issue journal

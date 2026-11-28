@@ -44,8 +44,3 @@ get '/agile_story_points',                 to: 'issue_tables#agile_story_points'
 
 # Attachment lookup for description image rendering
 get '/issue_images',                       to: 'issue_tables#issue_images'
-
-# Swagger API documentation
-get  '/inplace_issue_editor/api_doc',      to: 'inplace_issue_editor_swagger#index'
-get  '/inplace-issue-editor-api.yaml',     to: 'inplace_issue_editor_swagger#swagger',
-                                           defaults: { format: :yaml }
