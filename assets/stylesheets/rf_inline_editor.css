@@ -678,8 +678,10 @@ td:hover .rf-edit-icon,
 }
 
 /* Stable minimum widths — prevents column shifting during edit */
-/* Keep columns responsive so the Issues table never overflows or clips */
+/* Keep columns responsive and consistently left-aligned */
 .controller-issues.action-index .autoscroll { overflow-x: auto; max-width: 100%; }
+.controller-issues.action-index table.list.issues th,
+.controller-issues.action-index table.list.issues td { text-align: left !important; vertical-align: middle; }
 .controller-issues.action-index table.list td.rf-editing { min-width: 140px; }
 
 /* Done ratio percentage label */
