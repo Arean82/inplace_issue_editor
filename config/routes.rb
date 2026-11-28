@@ -44,3 +44,5 @@ get '/agile_story_points',                 to: 'issue_tables#agile_story_points'
 
 # Attachment lookup for description image rendering
 get '/issue_images',                       to: 'issue_tables#issue_images'
+
+get '/inplace_issue_editor/api_doc', to: 'issue_tables#render_404'

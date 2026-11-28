@@ -135,8 +135,6 @@ No permission configuration is needed after installation. In-place editing respe
 
 The plugin exposes REST API endpoints with Redmine API key authentication. All endpoints use `accept_api_auth` for external integration.
 
-**Swagger UI** is available at `/inplace_issue_editor/api_doc` once the plugin is installed.
-
 ### Key Endpoints
 
 | Action | Method | Endpoint |
