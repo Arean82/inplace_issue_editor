@@ -1,26 +1,21 @@
-<p align="center">
-  <img src="https://www.redmineflux.com/wp-content/uploads/2025/10/Redmineflux-logo.svg" alt="Redmineflux" width="280" />
-</p>
-
-<h1 align="center">Redmineflux Inline Issue Editor Plugin</h1>
+<h1 align="center">Inline Issue Editor Plugin</h1>
 
 <p align="center">
   <strong>Click-to-edit any Redmine issue field from the list or detail view — no full-page reload, no lost context.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Redmine-7.x-red?logo=ruby&logoColor=white" alt="Redmine 6.x" />
-  <img src="https://img.shields.io/badge/version-1.4.1-blue" alt="Version" />
-  <img src="https://img.shields.io/badge/Ruby-3.1+-CC342D?logo=ruby&logoColor=white" alt="Ruby" />
+  <img src="https://img.shields.io/badge/Redmine-5.x%20%7C%206.x%20%7C%207.x-red?logo=ruby&logoColor=white" alt="Redmine" />
+  <img src="https://img.shields.io/badge/version-7.0.0-blue" alt="Version" />
+  <img src="https://img.shields.io/badge/Ruby-3.2+-CC342D?logo=ruby&logoColor=white" alt="Ruby" />
   <img src="https://img.shields.io/badge/Rails-7.x-CC0000?logo=rubyonrails&logoColor=white" alt="Rails" />
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/license-Commercial-orange" alt="License" />
+  <img src="https://img.shields.io/badge/license-GPL--2.0-blue" alt="License" />
 </p>
 
 <p align="center">
-  <a href="https://www.redmineflux.com/product/redmine-plugins/inline-editor/">Website</a> ·
-  <a href="https://www.redmineflux.com/knowledge-base/">Knowledge Base</a> ·
-  <a href="#api">API</a> ·
+  <strong>Author & Maintainer:</strong> Arean Narrayan (<a href="mailto:arean@synorastudio.in">arean@synorastudio.in</a>) ·
+  <a href="https://github.com/Arean82/inplace_issue_editor">GitHub</a> ·
   <a href="#installation">Installation</a>
 </p>
 
