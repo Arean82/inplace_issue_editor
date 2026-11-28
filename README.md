@@ -43,30 +43,30 @@ Redmine's default edit flow requires opening a full form for every field change.
   - Data: Use demo data with realistic names (no "test123" or "admin")
   - Theme: Use the Scarlet or Daisy theme
   - Crop: Full page width, no browser chrome, no OS taskbar
-  - Naming: inline-editor-{view-name}.png (lowercase, hyphens)
+  - Naming: inplace-editor-{view-name}.png (lowercase, hyphens)
   - Location: assets/images/
 -->
 
-### List View Inline Editing
+### List View Inplace Editing
 
-<!-- TODO: Add screenshot — 1280x720 PNG showing the issue list with an active inline edit field open (e.g. assignee dropdown visible) -->
-![List View Inline Editing](assets/images/inline-editor-list-view.png)
+<!-- TODO: Add screenshot — 1280x720 PNG showing the issue list with an active inplace edit field open (e.g. assignee dropdown visible) -->
+![List View inplace Editing](assets/images/inplace-editor-list-view.png)
 
 *Edit any field directly from the issue list — filter and sort remain stable after each save.*
 
 ### Click-to-Edit on Issue Detail
 
-<!-- TODO: Add screenshot — 1280x720 PNG showing inline editing active on the issue detail page with a field in edit mode -->
-![Issue Detail Inline Edit](assets/images/inline-editor-detail.png)
+<!-- TODO: Add screenshot — 1280x720 PNG showing inplace editing active on the issue detail page with a field in edit mode -->
+![Issue Detail inplace Edit](assets/images/inplace-editor-detail.png)
 
-*Click a field on the issue detail page to edit inline — no navigation to the full edit form.*
+*Click a field on the issue detail page to edit inplace — no navigation to the full edit form.*
 
 ---
 
 ## Features
 
 ### For Developers / Team Members
-- Click any field to edit inline — no full-page form required
+- Click any field to edit inplace — no full-page form required
 - Edits save immediately; cancel with Escape or click away
 - List position, filters, and sort order remain stable after each save
 - Keyboard navigation: Tab between fields, arrow keys between issues, Enter to save
@@ -76,16 +76,16 @@ Redmine's default edit flow requires opening a full form for every field change.
 - Update status, assignee, and priority during standup or review without navigation overhead
 - Bulk field changes — apply one value to multiple selected issues in a single action
 - Confirmation prompt before bulk edits prevents accidental mass overwrites
-- Full audit trail: every inline edit logged in the issue journal with old value, new value, timestamp, and author
+- Full audit trail: every inplace edit logged in the issue journal with old value, new value, timestamp, and author
 
 ### For Administrators
-- Inline editing respects all existing Redmine role and field-level permissions — no bypasses
-- Custom fields configured in Redmine are available for inline editing
+- inplace editing respects all existing Redmine role and field-level permissions — no bypasses
+- Custom fields configured in Redmine are available for inplace editing
 - Compatible with Redmine's existing permission system — no additional permission configuration required
 - Swagger API documentation available at `/inplace_issue_editor/api_doc`
 
 ### Reporting & Audit
-- Every inline edit recorded identically to standard form edits in the issue journal
+- Every inplace edit recorded identically to standard form edits in the issue journal
 - Changed field, old value, new value, timestamp, and user logged on every change
 - Bulk edit history logged against each affected issue individually for full traceability
 - No separate audit log required — standard Redmine journal is the record
@@ -138,26 +138,26 @@ Navigate to **Administration > Plugins** — the Inplace Issue Editor plugin sho
 
 **Administration > Plugins > Inplace Issue Editor > Configure**
 
-The plugin uses Redmine's native permission and field configuration. No additional plugin-level settings are required for standard operation. Inline editing is active immediately after installation for all fields the user's role permits.
+The plugin uses Redmine's native permission and field configuration. No additional plugin-level settings are required for standard operation. inplace editing is active immediately after installation for all fields the user's role permits.
 
-### Enabling Custom Fields for Inline Editing
+### Enabling Custom Fields for inplace Editing
 
-Custom fields configured in **Administration > Custom Fields** are automatically available for inline editing. Field type determines the input control rendered inline (text, dropdown, date picker, checkbox).
+Custom fields configured in **Administration > Custom Fields** are automatically available for inplace editing. Field type determines the input control rendered inplace (text, dropdown, date picker, checkbox).
 
 ---
 
 ## Permissions
 
-The Inplace Issue Editor Plugin does not introduce new Redmine permissions. Inline editing is governed entirely by the existing Redmine role and field-level permission system.
+The Inplace Issue Editor Plugin does not introduce new Redmine permissions. inplace editing is governed entirely by the existing Redmine role and field-level permission system.
 
-| Redmine Permission | Inline Editing Behaviour |
+| Redmine Permission | inplace Editing Behaviour |
 |-------------------|--------------------------|
-| `edit_issues` | Full inline editing available for all permitted fields |
-| Field-level restrictions | Inline edit control is not rendered for restricted fields |
+| `edit_issues` | Full inplace editing available for all permitted fields |
+| Field-level restrictions | inplace edit control is not rendered for restricted fields |
 | Read-only fields | Displayed as text — no click-to-edit activated |
-| Project membership | Users outside the project cannot edit inline — standard Redmine rules apply |
+| Project membership | Users outside the project cannot edit inplace — standard Redmine rules apply |
 
-No permission configuration is needed after installation. Inline editing respects whatever permissions are already configured in your Redmine instance.
+No permission configuration is needed after installation. inplace editing respects whatever permissions are already configured in your Redmine instance.
 
 ---
 
@@ -224,33 +224,33 @@ touch tmp/restart.txt
 
 ## FAQ
 
-**Does inline editing bypass any Redmine permissions?**
-No. The plugin respects all existing Redmine role and field-level permissions. A user can only edit a field inline if their role permits editing that field through the standard form. Inline editing is a UI improvement — no permission rules are bypassed.
+**Does inplace editing bypass any Redmine permissions?**
+No. The plugin respects all existing Redmine role and field-level permissions. A user can only edit a field inplace if their role permits editing that field through the standard form. inplace editing is a UI improvement — no permission rules are bypassed.
 
-**Which fields can be edited inline?**
-Standard Redmine fields — status, priority, assignee, due date, estimated time, and category — are all editable inline. Custom fields configured in your Redmine instance can also be edited inline. Available fields depend on your Redmine configuration and the user's role permissions.
+**Which fields can be edited inplace?**
+Standard Redmine fields — status, priority, assignee, due date, estimated time, and category — are all editable inplace. Custom fields configured in your Redmine instance can also be edited inplace. Available fields depend on your Redmine configuration and the user's role permissions.
 
-**Are inline edits recorded in the issue journal?**
-Yes. Every inline edit is logged in the issue journal with the same detail as a standard form edit: changed field, old value, new value, timestamp, and the user who made the change. The audit trail is identical regardless of whether the edit was made inline or through the full edit form.
+**Are inplace edits recorded in the issue journal?**
+Yes. Every inplace edit is logged in the issue journal with the same detail as a standard form edit: changed field, old value, new value, timestamp, and the user who made the change. The audit trail is identical regardless of whether the edit was made inplace or through the full edit form.
 
 **Which Redmine versions are supported?**
 This plugin (`v1.0.0`) targets Redmine 6.0.7+ and 7.x out of the box.
 
 **Does bulk editing work with all field types?**
-Bulk inline editing is supported for assignee, status, priority, and other list-type fields. Date and text fields are editable inline per-issue but are not available in bulk mode. A confirmation prompt appears before bulk changes are applied.
+Bulk inplace editing is supported for assignee, status, priority, and other list-type fields. Date and text fields are editable inplace per-issue but are not available in bulk mode. A confirmation prompt appears before bulk changes are applied.
 
-**Does the list reset after an inline save?**
-No. The list position, active filters, and sort order remain stable after every inline save. The page does not reload — the updated value replaces the old one in place and the list stays exactly where it was.
+**Does the list reset after an inplace save?**
+No. The list position, active filters, and sort order remain stable after every inplace save. The page does not reload — the updated value replaces the old one in place and the list stays exactly where it was.
 
 ---
 
 ## Known Limitations
 
-- **No offline editing** — Inline edits require an active connection to the Redmine server. There is no offline mode with sync.
-- **Bulk edit limited to list-type fields** — Date fields and free-text fields are not available in bulk inline mode. Edit these per-issue.
+- **No offline editing** — inplace edits require an active connection to the Redmine server. There is no offline mode with sync.
+- **Bulk edit limited to list-type fields** — Date fields and free-text fields are not available in bulk inplace mode. Edit these per-issue.
 - **No mobile app** — The plugin works in mobile browsers but there is no dedicated iOS/Android app.
-- **Custom field availability depends on Redmine version** — Some custom field types introduced in newer Redmine versions may not render an inline input control in all configurations.
-- **No conditional field visibility** — Inline editing does not support conditional field display rules. If a field is visible in the list, it is editable inline for users with the appropriate permission.
+- **Custom field availability depends on Redmine version** — Some custom field types introduced in newer Redmine versions may not render an inplace input control in all configurations.
+- **No conditional field visibility** — inplace editing does not support conditional field display rules. If a field is visible in the list, it is editable inplace for users with the appropriate permission.
 
 
 
