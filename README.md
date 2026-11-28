@@ -234,7 +234,7 @@ Standard Redmine fields — status, priority, assignee, due date, estimated time
 Yes. Every inline edit is logged in the issue journal with the same detail as a standard form edit: changed field, old value, new value, timestamp, and the user who made the change. The audit trail is identical regardless of whether the edit was made inline or through the full edit form.
 
 **Which Redmine versions are supported?**
-The v6 version of this plugin targets Redmine 6.0.7 and higher. For Redmine 5.x, use the [v5 version](https://github.com/zehntech/-inplace-issue-editor-v5). For Redmine 4.x, the plugin includes compatibility shims that load automatically.
+This plugin (`v1.0.0`) supports Redmine 5.x, 6.x, and 7.x out of the box.
 
 **Does bulk editing work with all field types?**
 Bulk inline editing is supported for assignee, status, priority, and other list-type fields. Date and text fields are editable inline per-issue but are not available in bulk mode. A confirmation prompt appears before bulk changes are applied.
@@ -252,15 +252,6 @@ No. The list position, active filters, and sort order remain stable after every 
 - **Custom field availability depends on Redmine version** — Some custom field types introduced in newer Redmine versions may not render an inline input control in all configurations.
 - **No conditional field visibility** — Inline editing does not support conditional field display rules. If a field is visible in the list, it is editable inline for users with the appropriate permission.
 
-See the [full release notes](RELEASE_NOTES.md) for planned improvements.
 
----
-
-## Release Notes
-
-### v1.0.0 — 2026-11-28
-
-**Features**
--  Inplace-issue-editor plugin: Add Redmine Version 7.0 Compatibility with Backward Support for Redmine 5.x and 6.x
 
 
