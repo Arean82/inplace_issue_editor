@@ -23,7 +23,7 @@
 
 ## Overview
 
-The Inline Issue Editor Plugin adds click-to-edit capability directly to the Redmine issue list and detail views. Every standard field — status, priority, assignee, due date, estimated time — and every configured custom field is editable in place. Changes save immediately without a page reload. The audit trail is identical to standard form edits.
+The Inline Issue Editor Plugin adds click-to-edit capability universally across Redmine — working seamlessly on the issue list, issue detail views, project tables, project cards, and custom queries without requiring any third-party plugins. Every standard field — status, priority, assignee, due date, estimated time — and every configured custom field is editable in place. Changes save immediately without a page reload. The audit trail is identical to standard form edits.
 
 ```
 Click field → Edit value → Save → Continue — no navigation, no reload, no lost context
@@ -205,18 +205,6 @@ bundle exec rails test plugins/inplace_issue_editor/test/unit/models/issue_table
 
 ---
 
-## Works With
-
-| Plugin | How It Connects |
-|--------|-----------------|
-| **[Agile Board](https://www..com/product/redmine-plugins/agile-board/)** | Update sprint assignments directly from the backlog view during planning |
-| **[Workload](https://www..com/product/redmine-plugins/workload/)** | Adjust time estimates inline to keep capacity data current |
-| **[Testcase Management](https://www..com/product/redmine-plugins/testcase-management/)** | Update issue statuses inline during QA review without losing queue position |
-| **[Tags](https://www..com/product/redmine-plugins/tags/)** | Edit tags inline alongside other issue fields from the list view |
-| **[Notification](https://www..com/product/redmine-plugins/notification/)** | Inline field changes trigger the same notification rules as standard form edits |
-
----
-
 ## Uninstall
 
 ```bash
@@ -270,7 +258,7 @@ See the [full release notes](RELEASE_NOTES.md) for planned improvements.
 
 ## Release Notes
 
-### v7.0.0 — 2026-08-14
+### v1.0.0 — 2026-11-28
 
 **Features**
 -  Inplace-issue-editor plugin: Add Redmine Version 7.0 Compatibility with Backward Support for Redmine 5.x and 6.x
