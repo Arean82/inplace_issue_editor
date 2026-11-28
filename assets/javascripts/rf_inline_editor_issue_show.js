@@ -1597,7 +1597,7 @@
     var activeTabLink = curHistorySection.querySelector('.tabs a.selected');
     var activeTabId = activeTabLink ? activeTabLink.id.replace(/^tab-/, '') : 'history';
     curHistorySection.innerHTML = newHistorySection.innerHTML;
-    /* "checklist_history" (added by redmineflux_checklist, if installed)
+    /* "checklist_history" (added by _checklist, if installed)
        has its own switcher, rfChecklistShowHistoryTab - the other three
        (history/notes/properties) are core Redmine tabs, handled by core's
        own showIssueHistory. */
@@ -1707,7 +1707,7 @@
         if (displayWrap) displayWrap.innerHTML = newVal.innerHTML;
       });
 
-      /* Refresh the checklist plugin's section (redmineflux_checklist) —
+      /* Refresh the checklist plugin's section (_checklist) —
          also rendered by a view hook (view_issues_show_description_bottom),
          outside .issue.details, same as sprint/story-points above. Without
          this, its enabled/disabled state (computed from the issue's status

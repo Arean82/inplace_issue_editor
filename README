@@ -1,8 +1,8 @@
-# Redmineflux Inline Issue Editor Plugin
+# Inline Issue Editor Plugin
 
 ## Introduction
 
-The Redmineflux Inline Issue Editor Plugin enables fast in-place editing in Redmine, so users can update issue and project data directly from list/detail views without full page navigation.
+The Inline Issue Editor Plugin enables fast in-place editing in Redmine, so users can update issue and project data directly from list/detail views without full page navigation.
 
 It adds inline editing assets to issue and project screens and exposes helper APIs used by the editor UI.
 
@@ -19,7 +19,7 @@ It adds inline editing assets to issue and project screens and exposes helper AP
 
 ## Installation
 
-To install the Redmineflux Inline Issue Editor Plugin:
+To install the Inline Issue Editor Plugin:
 
 1. Ensure you have a working Redmine installation.
 2. Place the plugin in your Redmine `plugins` directory and keep the folder name as `inplace_issue_editor`.
@@ -130,4 +130,4 @@ This plugin includes and uses:
 
 For more information:
 
-https://www.redmineflux.com/knowledge-base/plugins/inline-editor-plugin/
+https://www..com/knowledge-base/plugins/inline-editor-plugin/

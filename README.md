@@ -41,7 +41,7 @@ Redmine's default edit flow requires opening a full form for every field change.
   - Format: PNG (no JPEG — text must be crisp)
   - Browser: Use Chrome at 100% zoom, hide bookmarks bar
   - Data: Use demo data with realistic names (no "test123" or "admin")
-  - Theme: Use the Redmineflux Scarlet or Daisy theme
+  - Theme: Use the Scarlet or Daisy theme
   - Crop: Full page width, no browser chrome, no OS taskbar
   - Naming: inline-editor-{view-name}.png (lowercase, hyphens)
   - Location: assets/images/
@@ -130,13 +130,13 @@ touch tmp/restart.txt
 
 ### Verify
 
-Navigate to **Administration > Plugins** — the Redmineflux Inline Issue Editor plugin should appear with version 1.4.1.
+Navigate to **Administration > Plugins** — the Inline Issue Editor plugin should appear with version 1.4.1.
 
 ---
 
 ## Configuration
 
-**Administration > Plugins > Redmineflux Inline Issue Editor > Configure**
+**Administration > Plugins > Inline Issue Editor > Configure**
 
 The plugin uses Redmine's native permission and field configuration. No additional plugin-level settings are required for standard operation. Inline editing is active immediately after installation for all fields the user's role permits.
 
@@ -205,6 +205,18 @@ bundle exec rails test plugins/inplace_issue_editor/test/unit/models/issue_table
 
 ---
 
+## Works With
+
+| Plugin | How It Connects |
+|--------|-----------------|
+| **[Agile Board](https://www..com/product/redmine-plugins/agile-board/)** | Update sprint assignments directly from the backlog view during planning |
+| **[Workload](https://www..com/product/redmine-plugins/workload/)** | Adjust time estimates inline to keep capacity data current |
+| **[Testcase Management](https://www..com/product/redmine-plugins/testcase-management/)** | Update issue statuses inline during QA review without losing queue position |
+| **[Tags](https://www..com/product/redmine-plugins/tags/)** | Edit tags inline alongside other issue fields from the list view |
+| **[Notification](https://www..com/product/redmine-plugins/notification/)** | Inline field changes trigger the same notification rules as standard form edits |
+
+---
+
 ## Uninstall
 
 ```bash
@@ -234,7 +246,7 @@ Standard Redmine fields — status, priority, assignee, due date, estimated time
 Yes. Every inline edit is logged in the issue journal with the same detail as a standard form edit: changed field, old value, new value, timestamp, and the user who made the change. The audit trail is identical regardless of whether the edit was made inline or through the full edit form.
 
 **Which Redmine versions are supported?**
-The v6 version of this plugin targets Redmine 6.0.7 and higher. For Redmine 5.x, use the [v5 version](https://github.com/zehntech/redmineflux-inplace-issue-editor-v5). For Redmine 4.x, the plugin includes compatibility shims that load automatically.
+The v6 version of this plugin targets Redmine 6.0.7 and higher. For Redmine 5.x, use the [v5 version](https://github.com/zehntech/-inplace-issue-editor-v5). For Redmine 4.x, the plugin includes compatibility shims that load automatically.
 
 **Does bulk editing work with all field types?**
 Bulk inline editing is supported for assignee, status, priority, and other list-type fields. Date and text fields are editable inline per-issue but are not available in bulk mode. A confirmation prompt appears before bulk changes are applied.
@@ -261,7 +273,7 @@ See the [full release notes](RELEASE_NOTES.md) for planned improvements.
 ### v7.0.0 — 2026-08-14
 
 **Features**
-- Redmineflux Inplace-issue-editor plugin: Add Redmine Version 7.0 Compatibility with Backward Support for Redmine 5.x and 6.x
+-  Inplace-issue-editor plugin: Add Redmine Version 7.0 Compatibility with Backward Support for Redmine 5.x and 6.x
 
 ---
 
@@ -269,15 +281,15 @@ See the [full release notes](RELEASE_NOTES.md) for planned improvements.
 
 | Channel | Link |
 |---------|------|
-| Knowledge Base | [redmineflux.com/knowledge-base](https://www.redmineflux.com/knowledge-base/) |
-| Plugin Docs | [knowledge-base/plugins/inline-editor-plugin](https://www.redmineflux.com/knowledge-base/plugins/inline-editor-plugin/) |
-| Email | support@redmineflux.com |
-| Website | [redmineflux.com](https://www.redmineflux.com) |
+| Knowledge Base | [.com/knowledge-base](https://www..com/knowledge-base/) |
+| Plugin Docs | [knowledge-base/plugins/inline-editor-plugin](https://www..com/knowledge-base/plugins/inline-editor-plugin/) |
+| Email | support@.com |
+| Website | [.com](https://www..com) |
 
 ---
 
 <p align="center">
-  <img src="https://www.redmineflux.com/wp-content/uploads/2025/10/Redmineflux-logo.svg" alt="Redmineflux" width="140" />
+  <img src="https://www..com/wp-content/uploads/2025/10/-logo.svg" alt="" width="140" />
 </p>
 
 <p align="center">
@@ -286,7 +298,7 @@ See the [full release notes](RELEASE_NOTES.md) for planned improvements.
 </p>
 
 <p align="center">
-  <a href="https://www.redmineflux.com">Website</a> ·
-  <a href="https://www.redmineflux.com/product/packs/all-plugins/">All Plugins</a> ·
-  <a href="https://www.redmineflux.com/about/">About Us</a>
+  <a href="https://www..com">Website</a> ·
+  <a href="https://www..com/product/packs/all-plugins/">All Plugins</a> ·
+  <a href="https://www..com/about/">About Us</a>
 </p>
