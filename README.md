@@ -33,36 +33,6 @@ Redmine's default edit flow requires opening a full form for every field change.
 
 ---
 
-## Screenshots
-
-<!--
-  SCREENSHOT GUIDELINES FOR CONTRIBUTORS:
-  - Resolution: 1280 x 720 pixels (16:9 ratio)
-  - Format: PNG (no JPEG — text must be crisp)
-  - Browser: Use Chrome at 100% zoom, hide bookmarks bar
-  - Data: Use demo data with realistic names (no "test123" or "admin")
-  - Theme: Use the Scarlet or Daisy theme
-  - Crop: Full page width, no browser chrome, no OS taskbar
-  - Naming: inplace-editor-{view-name}.png (lowercase, hyphens)
-  - Location: assets/images/
--->
-
-### List View Inplace Editing
-
-<!-- TODO: Add screenshot — 1280x720 PNG showing the issue list with an active inplace edit field open (e.g. assignee dropdown visible) -->
-![List View inplace Editing](assets/images/inplace-editor-list-view.png)
-
-*Edit any field directly from the issue list — filter and sort remain stable after each save.*
-
-### Click-to-Edit on Issue Detail
-
-<!-- TODO: Add screenshot — 1280x720 PNG showing inplace editing active on the issue detail page with a field in edit mode -->
-![Issue Detail inplace Edit](assets/images/inplace-editor-detail.png)
-
-*Click a field on the issue detail page to edit inplace — no navigation to the full edit form.*
-
----
-
 ## Features
 
 ### For Developers / Team Members
@@ -79,7 +49,7 @@ Redmine's default edit flow requires opening a full form for every field change.
 - Full audit trail: every inplace edit logged in the issue journal with old value, new value, timestamp, and author
 
 ### For Administrators
-- inplace editing respects all existing Redmine role and field-level permissions — no bypasses
+- In-place editing respects all existing Redmine role and field-level permissions — no bypasses
 - Custom fields configured in Redmine are available for inplace editing
 - Compatible with Redmine's existing permission system — no additional permission configuration required
 - Swagger API documentation available at `/inplace_issue_editor/api_doc`
@@ -138,9 +108,9 @@ Navigate to **Administration > Plugins** — the Inplace Issue Editor plugin sho
 
 **Administration > Plugins > Inplace Issue Editor > Configure**
 
-The plugin uses Redmine's native permission and field configuration. No additional plugin-level settings are required for standard operation. inplace editing is active immediately after installation for all fields the user's role permits.
+The plugin uses Redmine's native permission and field configuration. No additional plugin-level settings are required for standard operation. In-place editing is active immediately after installation for all fields the user's role permits.
 
-### Enabling Custom Fields for inplace Editing
+### Enabling Custom Fields for In-Place Editing
 
 Custom fields configured in **Administration > Custom Fields** are automatically available for inplace editing. Field type determines the input control rendered inplace (text, dropdown, date picker, checkbox).
 
@@ -148,16 +118,16 @@ Custom fields configured in **Administration > Custom Fields** are automatically
 
 ## Permissions
 
-The Inplace Issue Editor Plugin does not introduce new Redmine permissions. inplace editing is governed entirely by the existing Redmine role and field-level permission system.
+The Inplace Issue Editor Plugin does not introduce new Redmine permissions. In-place editing is governed entirely by the existing Redmine role and field-level permission system.
 
-| Redmine Permission | inplace Editing Behaviour |
+| Redmine Permission | In-Place Editing Behaviour |
 |-------------------|--------------------------|
 | `edit_issues` | Full inplace editing available for all permitted fields |
-| Field-level restrictions | inplace edit control is not rendered for restricted fields |
+| Field-level restrictions | In-place edit control is not rendered for restricted fields |
 | Read-only fields | Displayed as text — no click-to-edit activated |
 | Project membership | Users outside the project cannot edit inplace — standard Redmine rules apply |
 
-No permission configuration is needed after installation. inplace editing respects whatever permissions are already configured in your Redmine instance.
+No permission configuration is needed after installation. In-place editing respects whatever permissions are already configured in your Redmine instance.
 
 ---
 
