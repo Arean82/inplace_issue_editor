@@ -70,8 +70,6 @@ Redmine's default edit flow requires opening a full form for every field change.
 | **Frontend** | JavaScript (ES6), ERB templates |
 | **Database** | MySQL 5.7+ / PostgreSQL 9.6+ / SQLite 3 |
 | **Auth** | Redmine native (session + API key) |
-| **API Docs** | Swagger UI (built-in) |
-
 ---
 
 ## Installation
