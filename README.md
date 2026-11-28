@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Redmine-6.0.7%2B%20%7C%207.x-red?logo=ruby&logoColor=white" alt="Redmine 6.0.7+" />
   <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="Version" />
-  <img src="https://img.shields.io/badge/Ruby-3.2+-CC342D?logo=ruby&logoColor=white" alt="Ruby" />
+  <img src="https://img.shields.io/badge/Ruby-3.3+-CC342D?logo=ruby&logoColor=white" alt="Ruby 3.3+" />
   <img src="https://img.shields.io/badge/Rails-7.x-CC0000?logo=rubyonrails&logoColor=white" alt="Rails" />
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/license-GPL--2.0-blue" alt="License" />
@@ -77,7 +77,7 @@ Redmine's default edit flow requires opening a full form for every field change.
 ### Prerequisites
 
 - Redmine 6.0.7+
-- Ruby 3.1+, Rails 7.x
+- Ruby 3.3+, Rails 7.x
 
 ### Install
 
