@@ -15,6 +15,6 @@ Redmine::Plugin.register :inplace_issue_editor do
               'clean searchable dropdowns, permission-aware controls, and zero layout disruption.'
   version     '1.0.0'
   url         'https://github.com/Arean82/inplace_issue_editor'
-  requires_redmine version_or_higher: '5.0.0'
+  requires_redmine version_or_higher: '6.0.7'
   settings partial: 'settings/blank_pages'
 end

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Redmine-5.x%20%7C%206.x%20%7C%207.x-red?logo=ruby&logoColor=white" alt="Redmine" />
+  <img src="https://img.shields.io/badge/Redmine-6.0.7%2B%20%7C%207.x-red?logo=ruby&logoColor=white" alt="Redmine 6.0.7+" />
   <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="Version" />
   <img src="https://img.shields.io/badge/Ruby-3.2+-CC342D?logo=ruby&logoColor=white" alt="Ruby" />
   <img src="https://img.shields.io/badge/Rails-7.x-CC0000?logo=rubyonrails&logoColor=white" alt="Rails" />
@@ -130,7 +130,7 @@ touch tmp/restart.txt
 
 ### Verify
 
-Navigate to **Administration > Plugins** — the Inline Issue Editor plugin should appear with version 1.4.1.
+Navigate to **Administration > Plugins** — the Inline Issue Editor plugin should appear with version 1.0.0.
 
 ---
 
@@ -234,7 +234,7 @@ Standard Redmine fields — status, priority, assignee, due date, estimated time
 Yes. Every inline edit is logged in the issue journal with the same detail as a standard form edit: changed field, old value, new value, timestamp, and the user who made the change. The audit trail is identical regardless of whether the edit was made inline or through the full edit form.
 
 **Which Redmine versions are supported?**
-This plugin (`v1.0.0`) supports Redmine 5.x, 6.x, and 7.x out of the box.
+This plugin (`v1.0.0`) targets Redmine 6.0.7+ and 7.x out of the box.
 
 **Does bulk editing work with all field types?**
 Bulk inline editing is supported for assignee, status, priority, and other list-type fields. Date and text fields are editable inline per-issue but are not available in bulk mode. A confirmation prompt appears before bulk changes are applied.
