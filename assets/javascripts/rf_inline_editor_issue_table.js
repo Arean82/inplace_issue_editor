@@ -1735,3 +1735,49 @@
   }
 
 }(window, document));
+
+/* Keyboard navigation (Tab / Shift+Tab / Escape) and toast helper */
+(function () {
+  if (typeof document === 'undefined') return;
+
+  window.rfShowToast = function (message, isError) {
+    var existing = document.getElementById('rf-inline-toast');
+    if (existing) existing.remove();
+
+    var toast = document.createElement('div');
+    toast.id = 'rf-inline-toast';
+    toast.className = isError ? 'rf-toast rf-toast-error' : 'rf-toast rf-toast-ok';
+    toast.textContent = message;
+    document.body.appendChild(toast);
+
+    window.setTimeout(function () {
+      if (toast.parentNode) toast.parentNode.removeChild(toast);
+    }, 3500);
+  };
+
+  document.addEventListener('keydown', function (e) {
+    var active = document.activeElement;
+    if (!active) return;
+    var cell = active.closest && active.closest('td.rf-editing');
+    if (!cell) return;
+
+    if (e.key === 'Escape') {
+      var cancelBtn = cell.querySelector('.rf-cancel-btn, button[data-action="cancel"]');
+      if (cancelBtn) cancelBtn.click();
+      return;
+    }
+
+    if (e.key === 'Tab') {
+      var row = cell.closest('tr');
+      if (!row) return;
+      var cells = Array.prototype.slice.call(row.querySelectorAll('td[data-rf-editable="true"], td.rf-editable'));
+      var idx = cells.indexOf(cell);
+      if (idx === -1) return;
+      var nextIdx = e.shiftKey ? idx - 1 : idx + 1;
+      if (nextIdx >= 0 && nextIdx < cells.length) {
+        e.preventDefault();
+        cells[nextIdx].click();
+      }
+    }
+  });
+})();

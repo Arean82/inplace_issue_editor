@@ -1426,3 +1426,20 @@ div.text_cf.attribute > div.value > span.rf-show-display > p {
 div.custom-details {
   overflow: visible !important;
 }
+
+/* Toast notifications and dropdown overflow polish */
+.rf-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99999;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+.rf-toast-ok { background: #16a34a; }
+.rf-toast-error { background: #dc2626; }
+.controller-issues.action-index table.list td.rf-editing { position: relative; z-index: 50; }
