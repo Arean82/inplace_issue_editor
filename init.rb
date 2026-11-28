@@ -7,7 +7,7 @@ elsif Redmine::VERSION::MAJOR >= 5
 end
 
 Redmine::Plugin.register :inplace_issue_editor do
-  name        'Inline Issue Editor plugin'
+  name        'Inplace Issue Editor plugin'
   author      'Arean Narrayan'
   author_url  'https://github.com/Arean82'
   description 'Professional inline editing for Redmine issues, projects, and custom fields. ' \

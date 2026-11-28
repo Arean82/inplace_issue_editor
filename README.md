@@ -1,4 +1,4 @@
-<h1 align="center">Inline Issue Editor Plugin</h1>
+<h1 align="center">Inplace Issue Editor Plugin</h1>
 
 <p align="center">
   <strong>Click-to-edit any Redmine issue field from the list or detail view — no full-page reload, no lost context.</strong>
@@ -23,7 +23,7 @@
 
 ## Overview
 
-The Inline Issue Editor Plugin adds click-to-edit capability universally across Redmine — working seamlessly on the issue list, issue detail views, project tables, project cards, and custom queries without requiring any third-party plugins. Every standard field — status, priority, assignee, due date, estimated time — and every configured custom field is editable in place. Changes save immediately without a page reload. The audit trail is identical to standard form edits.
+The Inplace Issue Editor Plugin adds click-to-edit capability universally across Redmine — working seamlessly on the issue list, issue detail views, project tables, project cards, and custom queries without requiring any third-party plugins. Every standard field — status, priority, assignee, due date, estimated time — and every configured custom field is editable in place. Changes save immediately without a page reload. The audit trail is identical to standard form edits.
 
 ```
 Click field → Edit value → Save → Continue — no navigation, no reload, no lost context
@@ -130,13 +130,13 @@ touch tmp/restart.txt
 
 ### Verify
 
-Navigate to **Administration > Plugins** — the Inline Issue Editor plugin should appear with version 1.0.0.
+Navigate to **Administration > Plugins** — the Inplace Issue Editor plugin should appear with version 1.0.0.
 
 ---
 
 ## Configuration
 
-**Administration > Plugins > Inline Issue Editor > Configure**
+**Administration > Plugins > Inplace Issue Editor > Configure**
 
 The plugin uses Redmine's native permission and field configuration. No additional plugin-level settings are required for standard operation. Inline editing is active immediately after installation for all fields the user's role permits.
 
@@ -148,7 +148,7 @@ Custom fields configured in **Administration > Custom Fields** are automatically
 
 ## Permissions
 
-The Inline Issue Editor Plugin does not introduce new Redmine permissions. Inline editing is governed entirely by the existing Redmine role and field-level permission system.
+The Inplace Issue Editor Plugin does not introduce new Redmine permissions. Inline editing is governed entirely by the existing Redmine role and field-level permission system.
 
 | Redmine Permission | Inline Editing Behaviour |
 |-------------------|--------------------------|
