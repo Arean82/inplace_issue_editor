@@ -205,18 +205,6 @@ bundle exec rails test plugins/inplace_issue_editor/test/unit/models/issue_table
 
 ---
 
-## Works With
-
-| Plugin | How It Connects |
-|--------|-----------------|
-| **[Agile Board](https://www.redmineflux.com/product/redmine-plugins/agile-board/)** | Update sprint assignments directly from the backlog view during planning |
-| **[Workload](https://www.redmineflux.com/product/redmine-plugins/workload/)** | Adjust time estimates inline to keep capacity data current |
-| **[Testcase Management](https://www.redmineflux.com/product/redmine-plugins/testcase-management/)** | Update issue statuses inline during QA review without losing queue position |
-| **[Tags](https://www.redmineflux.com/product/redmine-plugins/tags/)** | Edit tags inline alongside other issue fields from the list view |
-| **[Notification](https://www.redmineflux.com/product/redmine-plugins/notification/)** | Inline field changes trigger the same notification rules as standard form edits |
-
----
-
 ## Uninstall
 
 ```bash
